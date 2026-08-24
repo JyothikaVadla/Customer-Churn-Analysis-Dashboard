@@ -2,93 +2,124 @@
 
 ## 📌 Project Overview
 
-This project analyzes customer churn data to identify the main factors that influence customers leaving a telecom service.
+This project is a Customer Churn Analysis Dashboard created using Power BI.
 
-The project uses **data analysis and visualization** to understand customer behavior, churn patterns, contract types, payment methods, internet services, tenure, technical support, and customer risk levels.
+The dashboard analyzes customer data to understand customer churn, identify high-risk customers, and find the factors that influence customer churn.
 
-The analysis is presented through an interactive **Power BI dashboard with two pages**.
+## 🛠️ Tools & Technologies
 
----
-
-# 🛠️ Tools & Technologies
-
-- Microsoft Excel
-- SQL
 - Power BI
 - DAX
+- Microsoft Excel
+- Power Query
+- Data Visualization
 
----
+## 📂 Dataset
 
-# 📊 Dashboard Pages
+The dataset contains information about **7,043 customers**.
 
-## 1️⃣ Customer Churn Analysis Dashboard
+Important fields include:
 
-This dashboard provides an overview of customer churn.
+- Customer ID
+- Gender
+- Tenure
+- Contract
+- Internet Service
+- Payment Method
+- Monthly Charges
+- Total Charges
+- Churn
 
-### Key KPIs
+## 🧹 Data Cleaning
 
-- Total Customers: **7,043**
-- Churned Customers: **1,869**
-- Churn Rate: **26.54%**
+The data was prepared using Power Query.
 
-### Analysis Included
+Steps included:
 
-- Contract Type vs Churn
+- Checked missing values
+- Removed duplicate records
+- Checked data types
+- Cleaned customer information
+- Prepared data for analysis
+- Created calculated columns and measures using DAX
+
+## 📊 Dashboard Pages
+
+### 1. Customer Churn Dashboard
+
+The dashboard provides an overview of:
+
+- Total Customers
+- Churned Customers
+- Churn Rate
 - Internet Service vs Churn
 - Payment Method vs Churn
-- Churn by Customer Tenure
+- Contract vs Churn
+- Churn by Tenure
 - Tech Support vs Churn
 
----
+### 2. Customer Risk Analysis
 
-## 2️⃣ Customer Risk Analysis
+This page identifies customers based on their risk category:
 
-This dashboard focuses on identifying customers based on their risk category.
+- 🟢 Low Risk
+- 🟠 Medium Risk
+- 🔴 High Risk
 
-### Risk Categories
-
-- 🔴 High Risk Customers: **1,024**
-- 🟠 Medium Risk Customers: **845**
-- 🟢 Low Risk Customers: **5,174**
-- High Risk Percentage: **14.54%**
-
-### Analysis Included
+It includes:
 
 - Customer Risk Distribution
 - Risk Category by Contract
 - Risk Category by Tenure
-- Top 10 High-Risk Customers
-- Interactive Slicers
+- High-Risk Customer Details
+- Internet Service filter
+- Contract filter
+- Payment Method filter
+
+## 🔍 Key Insights
+
+- The dashboard contains **7,043 customers**.
+- Customers are divided into Low, Medium, and High Risk categories.
+- Contract type has an important relationship with customer churn.
+- Internet service type affects churn behavior.
+- Customer tenure can be used to identify different risk patterns.
+- Payment methods show different churn patterns.
+- High-risk customers can be identified for targeted retention strategies.
+
+## 🎯 Business Objective
+
+The main objective is to help businesses:
+
+- Identify customers who may churn
+- Understand the reasons behind churn
+- Find high-risk customers
+- Improve customer retention
+- Support data-driven business decisions
+
+## 📸 Dashboard Preview
+
+### Customer Churn Dashboard
+
+Add your dashboard screenshot here.
+
+### Customer Risk Analysis
+
+Add your risk analysis screenshot here.
+
+## 🚀 How to Use
+
+1. Download the Power BI `.pbix` file.
+2. Open it using Microsoft Power BI Desktop.
+3. Explore the dashboard pages.
+4. Use the available filters and visuals to analyze customer churn and risk.
+
+## 👩‍💻 Author
+
+**Jyothika Vadla**
+
+GitHub:  
+https://github.com/JyothikaVadla
 
 ---
 
-# 🔍 Key Insights
-
-- Customers with **month-to-month contracts** show higher churn.
-- Contract type plays an important role in customer retention.
-- Internet service type is associated with different churn patterns.
-- Payment method can influence customer churn behavior.
-- Customers with lower tenure may require more attention for retention.
-- Technical support availability can affect customer retention.
-- Customer risk analysis helps identify customers who may need proactive retention strategies.
-
----
-
-# 📂 Project Structure
-
-```text
-Customer-Churn-Analysis/
-│
-├── Customer_Churn_Analysis_Dashboard.pbix
-│
-├── Dataset/
-│   └── customer_churn.csv
-│
-├── SQL/
-│   └── customer_churn.sql
-│
-├── Dashboard_Screenshots/
-│   ├── Customer_Churn_Dashboard.png
-│   └── Customer_Risk_Analysis.png
-│
-└── README.md
+⭐ If you find this project useful, feel free to star the repository!
